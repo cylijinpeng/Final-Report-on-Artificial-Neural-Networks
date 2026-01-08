@@ -1,0 +1,2 @@
+script,best_val_accuracy,best_epoch,test_loss,test_accuracy,test_macro_precision,test_macro_recall,test_macro_f1
+train_textcnn,0.7583572110792741,6,0.9097644917830583,0.7268385864374403,0.8045799372196325,0.7745512896151602,0.7868394385485316
